@@ -1,0 +1,8 @@
+# 本地依赖与缓存（体积大，无需提交）
+.pylibs/
+.torchcache/
+.mplcache/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "auc_by_method": {
+    "mahalanobis": 0.9718510291208221,
+    "elliptic_envelope": 0.9745236194509042,
+    "isolation_forest": 0.9819166290652874,
+    "one_class_svm": 0.957377390579987,
+    "knn_distance": 0.9674892691448868,
+    "lof": 0.9657769601888166
+  },
+  "isolation_forest": {
+    "auc": 0.9819166290652874,
+    "threshold": 1.69982571854993e-17,
+    "precision": 0.455,
+    "recall": 0.9680851063829787,
+    "f1": 0.6190476190476191
+  }
+}

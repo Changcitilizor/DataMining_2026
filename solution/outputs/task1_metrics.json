@@ -1,0 +1,9 @@
+{
+  "ARI": 1.0,
+  "NMI": 1.0,
+  "homogeneity": 1.0,
+  "completeness": 1.0,
+  "v_measure": 1.0,
+  "purity": 1.0,
+  "accuracy_after_matching": 1.0
+}
